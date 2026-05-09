@@ -1,0 +1,7 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stylized "F" for Furniture -->
+  <path d="M10 8H30V14H16V19H26V25H16V32H10V8Z" fill="black"/>
+  
+  <!-- Decorative line representing a shelf or table -->
+  <rect x="8" y="32" width="24" height="2" rx="1" fill="black"/>
+</svg>
